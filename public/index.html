@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SellSmart Call</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="phone">
+  <section id="start" class="screen">
+    <h1>SellSmart Call</h1>
+    <p>Find the mandi that pays you the most, by phone call.</p>
+    <ul class="steps"><li>Give a missed call</li><li>Speak in Telugu, Hindi or Marathi</li><li>Hear where to sell and how much more you earn</li></ul>
+    <button id="missed" class="big green">Give missed call</button>
+    <button id="sample" class="ghost">Watch a sample call</button>
+    <p class="fine">Sample in: <button class="lnk" data-l="hi">हिंदी</button><button class="lnk" data-l="te">తెలుగు</button><button class="lnk" data-l="mr">मराठी</button></p>
+    <p class="fine"><button class="lnk" id="vtest">Test voice</button></p>
+    <p id="vinfo" class="fine"></p>
+    <p class="fine">Demo uses sample onion prices, not live market data.</p>
+    <p id="support" class="note"></p>
+  </section>
+  <section id="calling" class="screen" hidden>
+    <h2>Calling you back...</h2>
+  </section>
+  <section id="incoming" class="screen" hidden>
+    <h2>Incoming call</h2>
+    <p>SellSmart Call</p>
+    <button id="accept" class="big green">Accept</button>
+  </section>
+  <section id="call" class="screen" hidden>
+    <div class="callbar"><span id="clang"></span><span id="timer">0:00</span></div>
+    <div id="orb" class="orb" aria-label="call status"></div>
+    <p id="status" class="status"></p>
+    <div id="card" class="card" hidden></div>
+    <div id="captions" class="captions" aria-live="polite"></div>
+    <button id="hang" class="big red">End call</button>
+  </section>
+  <section id="callback" class="screen" hidden>
+    <h2>Incoming price alert</h2>
+    <p id="cbtext"></p>
+    <button id="cbok" class="big green">OK</button>
+  </section>
+  <aside id="debug" class="debug" hidden>
+    <pre id="dbg">waiting...</pre>
+    <button id="sim">Simulate price hit</button>
+  </aside>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
